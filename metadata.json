@@ -1,0 +1,8 @@
+{
+  "name": "Real time translator",
+  "description": "An empty app",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
